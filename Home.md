@@ -38,7 +38,7 @@
 - [[Installation]]
 - [[Features]]
 - [[HUD]]
-- [[Easy Cast & Lures]]
+- [[Easy Cast and Lures]]
 - [[Gear Sets]]
 - [[Goals]]
 - [[Catch and Release]]
