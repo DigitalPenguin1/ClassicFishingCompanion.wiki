@@ -11,7 +11,6 @@
 3. Start fishing — all catches are tracked automatically
 
 > **Tip:** Right-click the minimap button to toggle the HUD. Hover over it for a quick stats summary.
-<img width="1024" height="1024" alt="Classic Fishing Companion Logo" src="https://github.com/user-attachments/assets/1ae995ee-54ed-44f4-a03d-21e591a4cd2a" />
 
 ---
 
