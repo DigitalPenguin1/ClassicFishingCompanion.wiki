@@ -1,4 +1,4 @@
-<img src="https://github.com/user-attachments/assets/1ae995ee-54ed-44f4-a03d-21e591a4cd2a" width="200"/>
+<img src="https://github.com/user-attachments/assets/1ae995ee-54ed-44f4-a03d-21e591a4cd2a" width="400"/>
 
 # Welcome to Classic Fishing Companion
 
