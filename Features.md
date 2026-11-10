@@ -26,7 +26,9 @@ See [[HUD]] for full details.
 
 ## Easy Cast
 
-Double right-click your fishing bobber to cast. CFC also automatically applies your selected lure when it expires — no manual re-applying needed.
+Double right-click anywhere to cast. CFC also automatically applies your selected lure when it expires — no manual re-applying needed.
+
+On WoW: Forever you can use a **Cast & Loot Key** instead: press it to cast, then press it again with your cursor on the bobber to loot.
 
 See [[Easy Cast and Lures]] for full details.
 
@@ -106,6 +108,7 @@ See [[Catch and Release]] for setup and usage.
 ## Alerts & Notifications
 
 - **Rare fish sound** — plays when you catch a rare fish
+- **Enhance Bobber Splash** — while fishing, unmutes the game and silences music, ambience and other non-effect sounds so the splash is easy to hear, with its own volume slider (Settings > Audio)
 - **Milestone notifications** — celebrate catch milestones in chat
 - **Missing lure warning** — on-screen alert when fishing without a lure
 - **Out-of-lure message** — chat warning when Easy Cast can't apply a lure (once per 10 min)
